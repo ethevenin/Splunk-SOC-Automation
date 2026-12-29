@@ -1,6 +1,5 @@
 # Screenshot Evidence
 
-Upload the nine PNG files from the provided `Splunk-SOC-Automation-Screenshots.zip` archive into this folder. Keep the filenames below unchanged so the links in the repository's main README work.
 
 1. `01-windows-security-log-configuration.png`
 2. `02-splunk-event-ingestion.png`
