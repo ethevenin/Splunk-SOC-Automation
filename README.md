@@ -122,7 +122,7 @@ The `screenshots/` folder contains the evidence in workflow order.
 
 | # | Screenshot | What it shows |
 |---|---|---|
-| 01 | [Windows Security log configuration](screenshots/01-windows-security-log-configuration.png) | Configuring the Windows Security log source |
+| 01 | [Windows Security log configuration]([screenshots/01-windows-security-log-configuration.png](https://github.com/ethevenin/Splunk-SOC-Automation/blob/main/01-windows-security-log-configuration.png)) | Configuring the Windows Security log source |
 | 02 | [Splunk event ingestion](screenshots/02-splunk-event-ingestion.png) | Windows events appearing in Splunk |
 | 03 | [Kali and Windows network connectivity](screenshots/03-kali-windows-network-connectivity.png) | Network connectivity between the lab systems |
 | 04 | [Failed logon Event ID 4625](screenshots/04-failed-logon-event-4625.png) | Example failed logon event |
