@@ -122,15 +122,15 @@ The `screenshots/` folder contains the evidence in workflow order.
 
 | # | Screenshot | What it shows |
 |---|---|---|
-| 01 | [Windows Security log configuration]([screenshots/01-windows-security-log-configuration.png](https://github.com/ethevenin/Splunk-SOC-Automation/blob/main/01-windows-security-log-configuration.png)) | Configuring the Windows Security log source |
-| 02 | [Splunk event ingestion](screenshots/02-splunk-event-ingestion.png) | Windows events appearing in Splunk |
-| 03 | [Kali and Windows network connectivity](screenshots/03-kali-windows-network-connectivity.png) | Network connectivity between the lab systems |
-| 04 | [Failed logon Event ID 4625](screenshots/04-failed-logon-event-4625.png) | Example failed logon event |
-| 05 | [Kali failed-login simulation](screenshots/05-kali-failed-login-simulation.png) | Controlled test activity from Kali |
-| 06 | [Splunk brute-force detection](screenshots/06-splunk-brute-force-detection.png) | Detection search and matching results |
-| 07 | [Python automation script](screenshots/07-python-automation-script.png) | Python script used to query Splunk |
-| 08 | [Automation execution](screenshots/08-automation-execution.png) | Running the automation script |
-| 09 | [Generated incident report](screenshots/09-generated-incident-report.png) | The resulting Markdown incident report |
+| 01 | Windows Security log configuration | Configuring the Windows Security log source |
+| 02 | Splunk event ingestion | Windows events appearing in Splunk |
+| 03 | Kali and Windows network connectivity | Network connectivity between the lab systems |
+| 04 | Failed logon Event ID 4625 | Example failed logon event |
+| 05 | Kali failed-login simulation | Controlled test activity from Kali |
+| 06 | Splunk brute-force detection | Detection search and matching results |
+| 07 | Python automation script | Python script used to query Splunk |
+| 08 | Automation execution | Running the automation script |
+| 09 | Generated incident report | The resulting Markdown incident report |
 
 ---
 
